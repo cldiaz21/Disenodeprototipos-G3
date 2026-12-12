@@ -1,0 +1,41 @@
+{
+  "estado": "ERC/DRC verificados; revisión física pendiente",
+  "erc_errores": 0,
+  "erc_avisos": 0,
+  "drc_errores": 0,
+  "drc_avisos": 0,
+  "sin_enrutar": 0,
+  "paridad": 0,
+  "mediciones": {
+    "pistas": 1520,
+    "vias": 82,
+    "longitud_mm": 3514.980106150696,
+    "anillo_THT_min_mm": 0.4,
+    "anillos_THT_insuficientes": [],
+    "anchos_3V3_mm": [
+      0.5
+    ],
+    "ancho_min_mm": 0.2,
+    "via_diametros_mm": [
+      0.6
+    ],
+    "via_taladros_mm": [
+      0.3
+    ]
+  },
+  "auditoria": {
+    "filas_fuente": 95,
+    "pines_netlist": 135,
+    "diferencias_con_fuente": [],
+    "diferencias_v2_v3": 108
+  },
+  "sha256": {
+    "CONSOLA_RETRO_BORRADOR.kicad_sch": "9c89bd7d1ebe51ecf163c4ba03bceaff0d6253f728f9dab5a3e976a7f9ef6be0",
+    "CONSOLA_RETRO_BORRADOR.kicad_pcb": "65f157c4b1baa02aae6b877f3138018e6da568185790ad7ce642b77160fd6682",
+    "CONSOLA_RETRO_BORRADOR.kicad_pro": "11322fbb570e8d1a24ceef7bc4c23564c3218e6792f9b3ded9241b2e2b4464c2",
+    "Consola_V3.kicad_sym": "28b22c6b4edc65634240497fd31027235bd9232cb15d49be8421d9335a5a5a29",
+    "sym-lib-table": "02387a239b07904660a6972896f464898b0ccf05e1c3d17714fd49175e7901a0",
+    "BOM.csv": "c60cb12b11f49300a2716122dbaa13525dd8525f997e59a5f9efd51a6f42798a",
+    "netlist.csv": "9b2660b7002a8840d2d7ff0b1f562629ada3c0f30429f04cf7c0c74b7f94e730"
+  }
+}

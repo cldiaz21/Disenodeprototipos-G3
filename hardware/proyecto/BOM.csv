@@ -1,0 +1,29 @@
+Referencia,Cantidad,Valor,Descripcion,Huella KiCad,THT/SMD,Cara,Notas
+SW1,1,UP,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW2,1,DOWN,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW3,1,LEFT,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW4,1,RIGHT,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW5,1,A,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW6,1,B,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW7,1,X,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW8,1,Y,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW9,1,PTS645VL39-2 LFS,"C&K SPST-NO lateral, 130 gf, 50 mA / 12 VDC",Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS,THT,Bottom,Gatillo L; actuador hacia borde superior; longitud 3.85 mm desde terminales frontales; validar carcasa
+SW10,1,PTS645VL39-2 LFS,"C&K SPST-NO lateral, 130 gf, 50 mA / 12 VDC",Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS,THT,Bottom,Gatillo R; actuador hacia borde superior; longitud 3.85 mm desde terminales frontales; validar carcasa
+SW11,1,SELECT,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW12,1,START,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW13,1,VOL_UP,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+SW14,1,VOL_DOWN,"Push button switch, generic, two pins",Button_Switch_THT:SW_PUSH_6mm,THT,Top,Dimensiones reales pendientes
+J1,1,MOD1 GPIO0-15,"Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)",Consola_Preliminar:Socket_1x20_Pad1p90,THT,Bottom,Dimensiones reales pendientes
+J2,1,MOD1 GPIO16-28 / POWER,"Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)",Consola_Preliminar:Socket_1x20_Pad1p90,THT,Bottom,Dimensiones reales pendientes
+J3,1,LCD Dupont,"Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)",Consola_Preliminar:Header_1x14_Pad1p90,THT,Top,Dimensiones reales pendientes
+J5,1,microSD Dupont,"Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)",Consola_Preliminar:Header_1x4_Pad1p90,THT,Top,Dimensiones reales pendientes
+U1,1,MAX98357A LRC BCLK DIN GAIN SD GND VIN,"Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)",Consola_Preliminar:Socket_1x7_Pad1p90,THT,Bottom,Dimensiones reales pendientes
+C1,1,220uF >=6.3V,Polarized capacitor,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,THT,Bottom,Dimensiones reales pendientes
+H1,1,M2,Mounting Hole without connection,MountingHole:MountingHole_2.2mm_M2,Mecanico NPTH,Top,"Agujero M2, no componente a comprar"
+H2,1,M2,Mounting Hole without connection,MountingHole:MountingHole_2.2mm_M2,Mecanico NPTH,Top,"Agujero M2, no componente a comprar"
+H3,1,M2,Mounting Hole without connection,MountingHole:MountingHole_2.2mm_M2,Mecanico NPTH,Top,"Agujero M2, no componente a comprar"
+H4,1,M2,Mounting Hole without connection,MountingHole:MountingHole_2.2mm_M2,Mecanico NPTH,Top,"Agujero M2, no componente a comprar"
+MOD1,1,Waveshare RP2350-Plus via J1/J2,"Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)",,THT,Bottom,Externo desmontable mediante J1/J2; USB y alturas pendientes
+LCD1,1,TFT ILI9341 2.4 pulgadas,Modulo 77.18x42.72 nominal,Externo mediante J3/J5,Modulo,Frente carcasa,Pinout fisico y ventana activa pendientes
+BAT1,1,LiPo 103450 3.7V,50x34x10 nominal,Fuera de PCB,Externo,Carcasa posterior,Directo a BAT de MOD1; polaridad y separacion Z pendientes
+SPK1,1,8 ohm 1 W diametro30,Parlante mono,Fuera de PCB,Externo,Carcasa posterior,Al borne de U1; profundidad y fijacion pendientes

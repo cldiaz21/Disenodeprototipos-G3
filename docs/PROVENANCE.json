@@ -1,0 +1,15 @@
+{
+  "board": "rp2040:rp2040:waveshare_rp2350_plus:freq=150",
+  "core_version": "6.4.0",
+  "original_source": "outputs/ConsolaColorExperimental",
+  "peanut_gb_source": "https://github.com/PicoPlus-devel/pico-peanutGB/blob/master/peanut_gb.h",
+  "recorded_upstream_blob": "abf2207894b97593253920716f575908c526bd43",
+  "historical_uf2_sha256": "6c2404e8caa89b3b090f87f2672c8f505c26c0401c5f9d28cf88297be112b1e8",
+  "source_sha256": {
+    "color_demo.h": "a141208b3d59820d07a84774d0d65a428d926372adc95c308fca6c1892bb80d6",
+    "ConsolaColorExperimental.ino": "a66213b5aa8a5f6d745e37fee217c0cb55bec414f1f6d3a5a7866e32059d59bc",
+    "direction_priority.h": "3161ed740566edce3fbb2c6f2c5c3002f13d4af8462020199bc2d99edde245d8",
+    "main.cpp": "92b8bef13d56c9122e44b91fd7a9ae179d5897fa43ca0f67eb0ec761b363691e",
+    "peanut_gb.h": "a644d46e26ed5d04547f9e68f8965a9217540f8c4f8e0c88487d60aab63aac3f"
+  }
+}

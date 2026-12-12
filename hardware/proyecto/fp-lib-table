@@ -1,0 +1,4 @@
+(fp_lib_table
+(version 7)
+(lib (name "Consola_Preliminar") (type "KiCad") (uri "${KIPRJMOD}/Consola_Preliminar.pretty") (options "") (descr "Derivadas candidatas de bibliotecas oficiales, pads 1.90/1.00; NO FABRICAR"))
+)

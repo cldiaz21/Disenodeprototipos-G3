@@ -1,0 +1,60 @@
+Informe de estadísticas de la placa
+=============================
+- Fecha: 26-10-2026 16:33:51
+- Proyecto: CONSOLA_RETRO_BORRADOR
+- Nombre de placa: CONSOLA_RETRO_BORRADOR
+
+Placa
+-----
+- Anchura: 160,0000 mm
+- Alto: 90,0000 mm
+- Área: 14345,022 mm²
+- Área de cobre frontal: 963,489 mm²
+- Área de cobre posterior: 12900,399 mm²
+- Margen mínimo de pista: 0,2500 mm
+- Ancho mínimo de pista: 0,2000 mm
+- Diámetro mín. de taladro: 0,3000 mm
+- Grosor del apilado de la placa: 1,6000 mm
+
+- Área de huellas frontal: 1333,405 mm²
+- Área de huellas posterior: 911,98 mm²
+- Densidad de componentes frontal: 9,30 %
+- Densidad de componentes posterior: 6,36 %
+Pads
+----
+- Agujero pasante: 123
+- SMD: 0
+- Conector: 0
+- NPTH: 4
+- Almenado: 0
+- Press-fit: 0
+
+Vías
+----
+- Vías pasantes: 83
+- Vías ciegas: 0
+- Vías enterradas: 0
+- Microvías: 0
+
+Componentes
+----------
+
+|                  | Lado frontal | Lado trasero | Total |
+|------------------|--------------|--------------|-------|
+|THT:              |           14 |            6 |    20 |
+|SMD:              |            0 |            0 |     0 |
+|No especificado:  |            4 |            0 |     4 |
+|Total:            |           18 |            6 |    24 |
+
+Agujeros de taladros
+-----------
+
+| Cantidad |   Forma |  Tamaño X |  Tamaño Y | Revestido | Vía/Pad | Capa inicial | Capa final |
+|----------|---------|-----------|-----------|-----------|---------|--------------|------------|
+|       83 | Redondo | 0,3000 mm | 0,3000 mm |       PTH |     Vía |         F.Cu |       B.Cu |
+|       65 | Redondo | 1,0000 mm | 1,0000 mm |       PTH |     Pad |         F.Cu |       B.Cu |
+|       48 | Redondo | 1,1000 mm | 1,1000 mm |       PTH |     Pad |         F.Cu |       B.Cu |
+|        4 | Redondo | 2,2000 mm | 2,2000 mm |      NPTH |     Pad |         F.Cu |       B.Cu |
+|        4 | Redondo | 1,3000 mm | 1,3000 mm |       PTH |     Pad |         F.Cu |       B.Cu |
+|        4 | Redondo | 0,9900 mm | 0,9900 mm |       PTH |     Pad |         F.Cu |       B.Cu |
+|        2 | Redondo | 0,8000 mm | 0,8000 mm |       PTH |     Pad |         F.Cu |       B.Cu |

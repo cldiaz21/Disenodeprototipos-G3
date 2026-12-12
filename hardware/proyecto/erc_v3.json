@@ -1,0 +1,1583 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-26T13:10:22",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/9f6b51c6-8ef5-55ce-935f-79a3bf1aca85",
+            "violations": [
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3492,
+                                "y": 1.5238
+                            },
+                            "uuid": "b789c196-c4a7-559f-bfd9-2f6e4efd55f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 1 [Pin_1, Passive, Line]",
+                            "pos": {
+                                "x": 0.3492,
+                                "y": 1.5238
+                            },
+                            "uuid": "d51c6511-837c-56e0-b006-256e465476d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3492,
+                                "y": 1.5492
+                            },
+                            "uuid": "28c5e9ab-ecbc-58fc-a14c-e94c13240cba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3492,
+                                "y": 1.5746
+                            },
+                            "uuid": "2b3373e3-face-554f-887d-9445683442c6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3492,
+                                "y": 1.6254
+                            },
+                            "uuid": "ce4ae3a1-c7a2-51c3-928e-d002d3ceda9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3492,
+                                "y": 1.6508
+                            },
+                            "uuid": "b3033367-9277-56b9-9da2-a78797c3016c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3492,
+                                "y": 1.6762
+                            },
+                            "uuid": "99b985a8-5767-5314-b6ab-2246b3f48db1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.4714
+                            },
+                            "uuid": "6820b046-1efa-5021-b3df-d0586580bb4e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 1 [Pin_1, Passive, Line]",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.4714
+                            },
+                            "uuid": "e4cca8ec-1021-53c9-bd62-9202fc5aa5cc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.4968
+                            },
+                            "uuid": "af2fdb5a-9ca6-55e8-aabe-93bb39a2ebb4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.5222
+                            },
+                            "uuid": "0c3e97be-d84d-5a03-9bf7-b2229ed42d92"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.5476
+                            },
+                            "uuid": "4556d788-db13-59bc-9670-ea49937c3de8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.573
+                            },
+                            "uuid": "68adff20-5fb5-50a3-9144-2acab63f0cde"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.5984
+                            },
+                            "uuid": "0dbc585b-6f65-56e7-8c13-832321057c69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.6238
+                            },
+                            "uuid": "2649d009-28be-55a5-818a-68cc67662f13"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.6492
+                            },
+                            "uuid": "8e7a63c5-d337-5f65-a82e-6c7327896322"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.6746
+                            },
+                            "uuid": "89e9e9fd-d308-5c32-88a1-b9ae25722bbd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.7
+                            },
+                            "uuid": "992fed24-1b37-5ed6-93e7-bd45f03a765e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.7254
+                            },
+                            "uuid": "59cf0c2e-f8ce-55bc-a7d1-474b6460495e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.7508
+                            },
+                            "uuid": "c8b50795-20b0-55b3-9382-d7ae290d04fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.7762
+                            },
+                            "uuid": "64f9b1f0-2793-5690-8f0b-f390d27a8b0f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.8016
+                            },
+                            "uuid": "907610af-08a8-55be-a6dd-12850716fffd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.827
+                            },
+                            "uuid": "06be6cbe-82d1-5204-ba89-10f6c5c5c6e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.8524
+                            },
+                            "uuid": "8976805f-c4b8-5ad8-a73d-2ed7ae91ca0b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.8778
+                            },
+                            "uuid": "75ceef7c-2f85-5037-bf72-d4c639b089c5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.9032
+                            },
+                            "uuid": "65c5aff8-0759-5ee9-8aac-b00fc826d3d8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.9286
+                            },
+                            "uuid": "96652fcf-2ce4-589b-af56-8d140490f9bb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.3992,
+                                "y": 0.954
+                            },
+                            "uuid": "5fb5a542-732c-56a1-9c7e-fb4616af67ba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin 1 [Pin_1, Passive, Line]",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.4476
+                            },
+                            "uuid": "2d3ec979-103b-5c7e-bef1-4c72eebf8600"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.4476
+                            },
+                            "uuid": "3b8b1d02-c527-5346-90bf-d8e811df5388"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.473
+                            },
+                            "uuid": "29f489f1-c427-5b3b-9cbc-4575d14bb76f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.4984
+                            },
+                            "uuid": "caa3dc2c-01fa-5ba8-99aa-e8e30ef115ed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.5238
+                            },
+                            "uuid": "e1501815-484c-5bd0-9eab-7bc4f02025a6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.5492
+                            },
+                            "uuid": "b5bc996b-d453-5e81-aeb4-a43284308fcf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.5746
+                            },
+                            "uuid": "e135f4d1-e03a-56ea-bf2a-85ccad2832bf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.6
+                            },
+                            "uuid": "dcb4cc22-c121-5b67-a3ea-a5f165ae10d2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.6254
+                            },
+                            "uuid": "efb5dc53-dace-53db-b25c-0397b64eb303"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 0.9992,
+                                "y": 1.6508
+                            },
+                            "uuid": "7db4b455-ca54-5f79-b8a7-37fd86a0e2c5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol C1 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.05,
+                                "y": 1.5619
+                            },
+                            "uuid": "07fe7afe-f402-5c6c-85a7-dacf7a3a9af5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.05,
+                                "y": 1.5619
+                            },
+                            "uuid": "ebc4d562-e31a-5b29-a87d-6ddbb6ad4cb1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.05,
+                                "y": 1.6381
+                            },
+                            "uuid": "9fd95394-3570-5769-bcdd-d4c998858104"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 1 [Pin_1, Passive, Line]",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.4714
+                            },
+                            "uuid": "ae9b5672-a5df-51ee-a72c-17407cb5ca7b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.4714
+                            },
+                            "uuid": "b3ba1dd8-bb15-5ea9-8b2b-b8113ba27b0f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.4968
+                            },
+                            "uuid": "fd592b85-cf63-57be-84ec-e5ae25bc712a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.5222
+                            },
+                            "uuid": "41743699-2aa9-5c83-9aef-22da207aeaea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.5476
+                            },
+                            "uuid": "52a33fc6-1be4-5975-81f3-f57a2440f9e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.573
+                            },
+                            "uuid": "81afb0b9-659e-5dfa-bd28-ac9db107bf64"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.5984
+                            },
+                            "uuid": "7fd903e6-86d0-58fc-910b-cc3eed85b60e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.6238
+                            },
+                            "uuid": "6a5bbcfb-e2f3-5218-981a-a215b065da42"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.6492
+                            },
+                            "uuid": "fcdbbc86-9f4b-5891-a4e3-823efe812515"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.6746
+                            },
+                            "uuid": "63e5f3e4-714c-547f-bdcc-bffdd720cb5f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.7254
+                            },
+                            "uuid": "9ec9fa46-06d2-5561-adca-37381c5cf0b0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.7508
+                            },
+                            "uuid": "ba11caab-3d67-5815-bb3c-ff1d20ef90b5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.7762
+                            },
+                            "uuid": "17e5b97b-7297-5f3e-8796-42bfa4eba510"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.8524
+                            },
+                            "uuid": "742cc563-7123-5d8e-a177-83e2b972723c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.3992,
+                                "y": 0.9032
+                            },
+                            "uuid": "59427dc4-6654-51b1-b72a-15c267d27d56"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol J5 Pin 1 [Pin_1, Passive, Line]",
+                            "pos": {
+                                "x": 1.6492,
+                                "y": 1.5746
+                            },
+                            "uuid": "262d7aef-ade0-533e-bd8c-7ce3621ee7cb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.6492,
+                                "y": 1.5746
+                            },
+                            "uuid": "38f30467-2820-542b-ab8e-9954a57c9792"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.6492,
+                                "y": 1.6
+                            },
+                            "uuid": "86964cde-5686-5fae-8a91-d240bb536d42"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.6492,
+                                "y": 1.6254
+                            },
+                            "uuid": "9946db2e-bf1b-5caf-9d06-1cf66f2ef662"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 1.6492,
+                                "y": 1.6508
+                            },
+                            "uuid": "4418f6da-f46a-5a05-b6b0-48cc582913bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 0.35
+                            },
+                            "uuid": "6b45bbce-0191-5722-9e20-ede1fc8a43fd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 0.35
+                            },
+                            "uuid": "c6b02987-f7af-5593-bcab-b2fe661dce71"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW4 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 0.75
+                            },
+                            "uuid": "28b03077-5a3c-5637-9451-8e9a7c928a43"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 0.75
+                            },
+                            "uuid": "9783fa3b-aadf-5d7b-ad90-9211267b77d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 1.15
+                            },
+                            "uuid": "7d3745e2-9210-54d9-9e62-3f6b02a25628"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW7 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 1.15
+                            },
+                            "uuid": "e37875d0-fe90-5682-b7db-ff94c8a3853f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 1.55
+                            },
+                            "uuid": "1bed6370-ca53-5d51-87e8-459b0c9b30f8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW10 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 1.55
+                            },
+                            "uuid": "c65ffdec-2321-5417-ab75-203a090c4664"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW13 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 1.95
+                            },
+                            "uuid": "737425f5-801b-55ed-b0a1-d89ce1f2d73b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.1492,
+                                "y": 1.95
+                            },
+                            "uuid": "7b0105a1-32d6-5a29-8010-0c3234bfde22"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.2508,
+                                "y": 0.35
+                            },
+                            "uuid": "abf2106c-f2a6-520b-b909-83827e96e798"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.2508,
+                                "y": 0.75
+                            },
+                            "uuid": "3fd9fb1b-155e-596f-b1b1-aee1848b0388"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.2508,
+                                "y": 1.15
+                            },
+                            "uuid": "7c3a596e-6c3d-5375-94fc-502e94dbca4c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.2508,
+                                "y": 1.55
+                            },
+                            "uuid": "fe6db874-92e6-5663-a8fd-4a7369ddf3f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.2508,
+                                "y": 1.95
+                            },
+                            "uuid": "bc0da559-7f2e-5d9a-868a-c0a22017bfdf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 0.35
+                            },
+                            "uuid": "32b0cbdd-0c11-581e-ab33-214806100055"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW2 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 0.35
+                            },
+                            "uuid": "a86d68f9-42b9-5f8e-b4a7-ae343aed3d67"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW5 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 0.75
+                            },
+                            "uuid": "2e7eb201-e094-5c47-9079-64efd0ddedb1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 0.75
+                            },
+                            "uuid": "f8970ae5-42c4-50cc-aa6e-d41614716668"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 1.15
+                            },
+                            "uuid": "d84d8891-e301-5aa6-bf7a-da19591770d0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW8 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 1.15
+                            },
+                            "uuid": "e6524f70-8fd3-5426-b4db-6c20a93ff18a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 1.55
+                            },
+                            "uuid": "0d7c6b88-af8d-5317-bfef-857b3e8cbf6a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW11 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 1.55
+                            },
+                            "uuid": "da5aaa2f-46f8-5339-b1f3-4cf438959d67"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW14 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 1.95
+                            },
+                            "uuid": "3e554151-4e35-50db-ac18-09081b9f6094"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.6992,
+                                "y": 1.95
+                            },
+                            "uuid": "e82763c2-5a03-576d-b908-348af7752079"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.8008,
+                                "y": 0.35
+                            },
+                            "uuid": "87439b1e-2f49-5e80-be04-e87c5c55070c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.8008,
+                                "y": 0.75
+                            },
+                            "uuid": "be2f8be2-aa2e-5bda-9351-02944b0e2c0f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.8008,
+                                "y": 1.15
+                            },
+                            "uuid": "541715f9-07b5-5670-8974-ae8c4e6daed1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.8008,
+                                "y": 1.55
+                            },
+                            "uuid": "e89861f1-2831-570a-a0a4-0b7ab78b9021"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 2.8008,
+                                "y": 1.95
+                            },
+                            "uuid": "d74e06cd-e15d-5a4c-a026-9697a9c5bba0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 3.2492,
+                                "y": 0.35
+                            },
+                            "uuid": "ab29684b-5b52-5c60-b4db-96e3effe95af"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 3.2492,
+                                "y": 0.35
+                            },
+                            "uuid": "c39d0679-4fd2-587f-bfdd-2eaa6ef76f35"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW6 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 3.2492,
+                                "y": 0.75
+                            },
+                            "uuid": "0b68dcc3-c75f-504a-9287-fa9329f829f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 3.2492,
+                                "y": 0.75
+                            },
+                            "uuid": "6b516fa9-55ce-5944-a0b9-4da477c5e265"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 3.2492,
+                                "y": 1.15
+                            },
+                            "uuid": "4eba8760-5ea1-5ff4-af24-1c68987e5f0e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW9 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 3.2492,
+                                "y": 1.15
+                            },
+                            "uuid": "60c56a11-60f5-544c-a9f1-ea70cd6e3790"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol SW12 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 3.2492,
+                                "y": 1.55
+                            },
+                            "uuid": "20cb8278-47d6-592b-8009-313c89315801"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 3.2492,
+                                "y": 1.55
+                            },
+                            "uuid": "d22a846a-b6a7-58bb-a123-30441c759f66"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 3.3508,
+                                "y": 0.35
+                            },
+                            "uuid": "33c50e17-37ad-553e-a477-bd2458e8e360"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 3.3508,
+                                "y": 0.75
+                            },
+                            "uuid": "55fb0ec4-14d4-598d-b342-cf38d567751c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 3.3508,
+                                "y": 1.15
+                            },
+                            "uuid": "326fd08d-7482-5ee0-9926-f1646f4ef7f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Hilo horizontal, longitud 0,0762 mm",
+                            "pos": {
+                                "x": 3.3508,
+                                "y": 1.55
+                            },
+                            "uuid": "7d0bd9dd-3df0-5beb-ad09-cb804d4d4646"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                }
+            ]
+        }
+    ],
+    "source": "CONSOLA_RETRO_BORRADOR.kicad_sch"
+}

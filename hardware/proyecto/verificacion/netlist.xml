@@ -1,0 +1,1036 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\vcerdac\Downloads\material_alumnos_pcb_cli_llm\PCB_CLI_LLM\MI_PROYECTO\ENTREGA_FINAL\proyecto\CONSOLA_RETRO_BORRADOR.kicad_sch</source>
+    <date>2026-10-21T12:46:45</date>
+    <tool>Eeschema 10.0.7</tool>
+    <textvar name="ESTADO">ENTREGA PRELIMINAR INCOMPLETA - NO FABRICAR</textvar>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Consola retro - BORRADOR FUNCIONAL</title>
+        <company>Grupo 4 - laboratorio universitario</company>
+        <rev>BORRADOR 0.1</rev>
+        <date>2026-10-21</date>
+        <source>CONSOLA_RETRO_BORRADOR.kicad_sch</source>
+        <comment number="1" value="INCOMPLETO - NO FABRICAR - FASE 1 NO APROBADA"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/MOD1 - Waveshare RP2350-Plus/" tstamps="/0035b75b-612e-593f-9371-a354a7656d25/">
+      <title_block>
+        <title>MOD1 - Interfaz de la Waveshare</title>
+        <company>Grupo 4 - laboratorio universitario</company>
+        <rev>BORRADOR 0.1</rev>
+        <date>2026-10-21</date>
+        <source>MOD1.kicad_sch</source>
+        <comment number="1" value="INCOMPLETO - NO FABRICAR - FASE 1 NO APROBADA"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/LCD1 - ILI9341 SPI externa/" tstamps="/53115f7d-07bd-50fe-a60c-dc10b49ca946/">
+      <title_block>
+        <title>LCD1 - ILI9341 / J3 propio PCB</title>
+        <company>Grupo 4 - laboratorio universitario</company>
+        <rev>BORRADOR 0.1</rev>
+        <date>2026-10-21</date>
+        <source>LCD1.kicad_sch</source>
+        <comment number="1" value="INCOMPLETO - NO FABRICAR - FASE 1 NO APROBADA"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/U1 - MAX98357A MORADO MONO/" tstamps="/fe096fc2-cd6a-5d9f-a630-0a32a6a063b0/">
+      <title_block>
+        <title>U1 - Modulo MAX98357A morado / MONO</title>
+        <company>Grupo 4 - laboratorio universitario</company>
+        <rev>BORRADOR 0.1</rev>
+        <date>2026-10-21</date>
+        <source>U1.kicad_sch</source>
+        <comment number="1" value="INCOMPLETO - NO FABRICAR - FASE 1 NO APROBADA"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="H1">
+      <value>M2 NPTH 2.2 mm</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d76df05e-8f91-53bc-8cc4-3ca850deeb42</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M2 NPTH 2.2 mm</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e6c39c56-b7e6-5b70-a39c-be510264dfc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M2 NPTH 2.2 mm</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7e0ff4d-b284-5d46-b1df-dc46cbdefe0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M2 NPTH 2.2 mm</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7904777-5463-5c3f-bf99-e1523e212cd4</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SPK1">
+      <value>8 ohm / 1 W / D30</value>
+      <description>Speaker</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata"/>
+        <field name="Pendiente">Salida diferencial; ninguno de los dos terminales va a GND.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Speaker</field>
+      </fields>
+      <libsource lib="Device" part="Speaker" description="Speaker"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value=""/>
+      <property name="Pendiente" value="Salida diferencial; ninguno de los dos terminales va a GND."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <property name="ki_keywords" value="speaker sound"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>78aebe36-f708-5155-b2d1-156a5f39120e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>ARRIBA</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Pendiente">Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico.</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Button_Switch_THT:SW_PUSH_6mm"/>
+      <property name="Pendiente" value="Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2007979-b785-5b71-bdd2-392f2aee9c9d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>ABAJO</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Pendiente">Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico.</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Button_Switch_THT:SW_PUSH_6mm"/>
+      <property name="Pendiente" value="Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>908d5511-f3a6-5b33-b8aa-ceca5de3bb9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW3">
+      <value>IZQUIERDA</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Pendiente">Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico.</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Button_Switch_THT:SW_PUSH_6mm"/>
+      <property name="Pendiente" value="Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c000f1c-1f14-531d-89ea-96a30ab0e574</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW4">
+      <value>DERECHA</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Pendiente">Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico.</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Button_Switch_THT:SW_PUSH_6mm"/>
+      <property name="Pendiente" value="Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8677b3b2-c537-523d-9ef8-0618e06a148c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW5">
+      <value>A</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Pendiente">Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico.</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Button_Switch_THT:SW_PUSH_6mm"/>
+      <property name="Pendiente" value="Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26701fc8-2fc7-5f54-a460-8d28a2a42bd7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW6">
+      <value>B</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Pendiente">Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico.</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Button_Switch_THT:SW_PUSH_6mm"/>
+      <property name="Pendiente" value="Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d72ab5d-f0fa-5301-9677-c1c8270b8f29</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW7">
+      <value>START</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Pendiente">Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico.</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Button_Switch_THT:SW_PUSH_6mm"/>
+      <property name="Pendiente" value="Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc9cbdd0-026a-51d2-8b94-e7edb6217da2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW8">
+      <value>SELECT</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Pendiente">Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico.</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Button_Switch_THT:SW_PUSH_6mm"/>
+      <property name="Pendiente" value="Simbolo logico; pares internos de las cuatro patas pendientes de contraste fisico."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>22f74741-cfd2-5173-bfa6-a4c87d006921</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW9">
+      <value>OFF al cerrar</value>
+      <description>Single Pole Single Throw (SPST) switch</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata"/>
+        <field name="Pendiente">Terminales funcionales; modelo y numeracion fisica de SW9 pendientes.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Single Pole Single Throw (SPST) switch</field>
+      </fields>
+      <libsource lib="Switch" part="SW_SPST" description="Single Pole Single Throw (SPST) switch"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value=""/>
+      <property name="Pendiente" value="Terminales funcionales; modelo y numeracion fisica de SW9 pendientes."/>
+      <property name="Sheetname" value="CONSOLA_RETRO_BORRADOR"/>
+      <property name="Sheetfile" value="CONSOLA_RETRO_BORRADOR.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <property name="ki_keywords" value="switch lever"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5cc7439a-0363-5b66-9414-7247bc5ab9b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Socket MOD1 - fisicos 1 a 20</value>
+      <footprint>Consola_Preliminar:Socket_1x20_Pad1p90</footprint>
+      <description>Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical</field>
+        <field name="Pendiente"/>
+        <field name="Footprint">Consola_Preliminar:Socket_1x20_Pad1p90</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x20" description="Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"/>
+      <property name="Pendiente" value=""/>
+      <property name="Sheetname" value="MOD1 - Waveshare RP2350-Plus"/>
+      <property name="Sheetfile" value="hojas/MOD1.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/MOD1 - Waveshare RP2350-Plus/" tstamps="/0035b75b-612e-593f-9371-a354a7656d25/"/>
+      <tstamps>ac5a2ee5-bd34-52fd-955b-f5d54ac049fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Socket MOD1 - fisicos 21 a 40</value>
+      <footprint>Consola_Preliminar:Socket_1x20_Pad1p90</footprint>
+      <description>Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical</field>
+        <field name="Pendiente"/>
+        <field name="Footprint">Consola_Preliminar:Socket_1x20_Pad1p90</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x20" description="Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"/>
+      <property name="Pendiente" value=""/>
+      <property name="Sheetname" value="MOD1 - Waveshare RP2350-Plus"/>
+      <property name="Sheetfile" value="hojas/MOD1.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/MOD1 - Waveshare RP2350-Plus/" tstamps="/0035b75b-612e-593f-9371-a354a7656d25/"/>
+      <tstamps>d94fefa8-19fd-594a-8104-6d54261ead42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>LCD1 - MAPA PROPIO PCB</value>
+      <footprint>Consola_Preliminar:Header_1x14_Pad1p90</footprint>
+      <description>Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata">Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical</field>
+        <field name="Pendiente">Numeracion propia PCB, no pinout fisico de LCD1. VCC/LED, MISO y tactil pendientes.</field>
+        <field name="Footprint">Consola_Preliminar:Header_1x14_Pad1p90</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x14" description="Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value="Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical"/>
+      <property name="Pendiente" value="Numeracion propia PCB, no pinout fisico de LCD1. VCC/LED, MISO y tactil pendientes."/>
+      <property name="Sheetname" value="LCD1 - ILI9341 SPI externa"/>
+      <property name="Sheetfile" value="hojas/LCD1.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/LCD1 - ILI9341 SPI externa/" tstamps="/53115f7d-07bd-50fe-a60c-dc10b49ca946/"/>
+      <tstamps>ae75419e-59d6-5b41-9834-e19b7c19e293</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>SALIDA U1 - BORNERA SEPARADA</value>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Estado">SOLO REPRESENTACION LOGICA - NO FABRICAR</field>
+        <field name="Pendiente">Bornera existente en modulo U1. Numeracion propia, NO orden fisico confirmado. No componente adicional de PCB.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Estado" value="SOLO REPRESENTACION LOGICA - NO FABRICAR"/>
+      <property name="Pendiente" value="Bornera existente en modulo U1. Numeracion propia, NO orden fisico confirmado. No componente adicional de PCB."/>
+      <property name="Sheetname" value="U1 - MAX98357A MORADO MONO"/>
+      <property name="Sheetfile" value="hojas/U1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/U1 - MAX98357A MORADO MONO/" tstamps="/fe096fc2-cd6a-5d9f-a630-0a32a6a063b0/"/>
+      <tstamps>e33ca437-0311-5521-9b6b-df64ecda1eba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>U1 - INTERFAZ LOGICA 7P</value>
+      <description>Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Estado">BORRADOR - NO FABRICAR</field>
+        <field name="Huella_candidata"/>
+        <field name="Pendiente">Mapa logico propio, no orden real del modulo. VIN/SD/GAIN pendientes. SPK independiente.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x07" description="Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Estado" value="BORRADOR - NO FABRICAR"/>
+      <property name="Huella_candidata" value=""/>
+      <property name="Pendiente" value="Mapa logico propio, no orden real del modulo. VIN/SD/GAIN pendientes. SPK independiente."/>
+      <property name="Sheetname" value="U1 - MAX98357A MORADO MONO"/>
+      <property name="Sheetfile" value="hojas/U1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/U1 - MAX98357A MORADO MONO/" tstamps="/fe096fc2-cd6a-5d9f-a630-0a32a6a063b0/"/>
+      <tstamps>6d2d6920-a6b2-5654-8b35-c62ff6a4c0ee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x07">
+      <description>Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x07</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x14">
+      <description>Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+        <pin num="11" name="Pin_11" type="passive"/>
+        <pin num="12" name="Pin_12" type="passive"/>
+        <pin num="13" name="Pin_13" type="passive"/>
+        <pin num="14" name="Pin_14" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x20">
+      <description>Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x20</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x20, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+        <pin num="11" name="Pin_11" type="passive"/>
+        <pin num="12" name="Pin_12" type="passive"/>
+        <pin num="13" name="Pin_13" type="passive"/>
+        <pin num="14" name="Pin_14" type="passive"/>
+        <pin num="15" name="Pin_15" type="passive"/>
+        <pin num="16" name="Pin_16" type="passive"/>
+        <pin num="17" name="Pin_17" type="passive"/>
+        <pin num="18" name="Pin_18" type="passive"/>
+        <pin num="19" name="Pin_19" type="passive"/>
+        <pin num="20" name="Pin_20" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Speaker">
+      <description>Speaker</description>
+      <fields>
+        <field name="Reference">LS</field>
+        <field name="Value">Speaker</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Speaker</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="input"/>
+        <pin num="2" name="2" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical" part="MountingHole">
+      <description>Mounting Hole without connection</description>
+      <footprints>
+        <fp>MountingHole*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+    </libpart>
+    <libpart lib="Switch" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_SPST">
+      <description>Single Pole Single Throw (SPST) switch</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_SPST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Single Pole Single Throw (SPST) switch</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Mechanical">
+      <uri>${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym</uri>
+    </library>
+    <library logical="Switch">
+      <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/AUDIO_BCLK" class="Default">
+      <node ref="J2" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/AUDIO_DIN" class="Default">
+      <node ref="J2" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+    </net>
+    <net code="3" name="/AUDIO_LRC" class="Default">
+      <node ref="J2" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+    </net>
+    <net code="4" name="/AUDIO_SPK_NEG" class="Default">
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="SPK1" pin="2" pinfunction="2_2" pintype="input"/>
+    </net>
+    <net code="5" name="/AUDIO_SPK_POS" class="Default">
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="SPK1" pin="1" pinfunction="1_1" pintype="input"/>
+    </net>
+    <net code="6" name="/LCD1 - ILI9341 SPI externa/LED_PEND" class="Default">
+      <node ref="J3" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
+    </net>
+    <net code="7" name="/LCD1 - ILI9341 SPI externa/T_CLK" class="Default">
+      <node ref="J3" pin="10" pinfunction="Pin_10_10" pintype="passive"/>
+    </net>
+    <net code="8" name="/LCD1 - ILI9341 SPI externa/T_CS" class="Default">
+      <node ref="J3" pin="11" pinfunction="Pin_11_11" pintype="passive"/>
+    </net>
+    <net code="9" name="/LCD1 - ILI9341 SPI externa/T_DIN" class="Default">
+      <node ref="J3" pin="12" pinfunction="Pin_12_12" pintype="passive"/>
+    </net>
+    <net code="10" name="/LCD1 - ILI9341 SPI externa/VCC_PEND" class="Default">
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="/LCD_CS" class="Default">
+      <node ref="J1" pin="17" pinfunction="Pin_17_17" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+    </net>
+    <net code="12" name="/LCD_DC" class="Default">
+      <node ref="J1" pin="20" pinfunction="Pin_20_20" pintype="passive"/>
+      <node ref="J3" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+    </net>
+    <net code="13" name="/LCD_MOSI" class="Default">
+      <node ref="J1" pin="15" pinfunction="Pin_15_15" pintype="passive"/>
+      <node ref="J3" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
+    </net>
+    <net code="14" name="/LCD_RESET" class="Default">
+      <node ref="J1" pin="19" pinfunction="Pin_19_19" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+    </net>
+    <net code="15" name="/LCD_SCK" class="Default">
+      <node ref="J1" pin="14" pinfunction="Pin_14_14" pintype="passive"/>
+      <node ref="J3" pin="7" pinfunction="Pin_7_7" pintype="passive"/>
+    </net>
+    <net code="16" name="/PWR_EN" class="Default">
+      <node ref="J2" pin="17" pinfunction="Pin_17_17" pintype="passive"/>
+      <node ref="SW9" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="17" name="/SIG_A" class="Default">
+      <node ref="J1" pin="9" pinfunction="Pin_9_9" pintype="passive"/>
+      <node ref="SW5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="18" name="/SIG_B" class="Default">
+      <node ref="J1" pin="10" pinfunction="Pin_10_10" pintype="passive"/>
+      <node ref="SW6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="/SIG_DOWN" class="Default">
+      <node ref="J1" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="20" name="/SIG_LEFT" class="Default">
+      <node ref="J1" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="21" name="/SIG_RIGHT" class="Default">
+      <node ref="J1" pin="7" pinfunction="Pin_7_7" pintype="passive"/>
+      <node ref="SW4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="22" name="/SIG_SELECT" class="Default">
+      <node ref="J1" pin="12" pinfunction="Pin_12_12" pintype="passive"/>
+      <node ref="SW8" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="23" name="/SIG_START" class="Default">
+      <node ref="J1" pin="11" pinfunction="Pin_11_11" pintype="passive"/>
+      <node ref="SW7" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="24" name="/SIG_UP" class="Default">
+      <node ref="J1" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="25" name="/U1 - MAX98357A MORADO MONO/GAIN_PEND" class="Default">
+      <node ref="U1" pin="7" pinfunction="Pin_7_7" pintype="passive"/>
+    </net>
+    <net code="26" name="/U1 - MAX98357A MORADO MONO/SD_PEND" class="Default">
+      <node ref="U1" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
+    </net>
+    <net code="27" name="/U1 - MAX98357A MORADO MONO/VIN_PEND" class="Default">
+      <node ref="U1" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+    </net>
+    <net code="28" name="3V3" class="Default">
+      <node ref="J2" pin="16" pinfunction="Pin_16_16" pintype="passive"/>
+    </net>
+    <net code="29" name="GND" class="Default">
+      <node ref="J1" pin="13" pinfunction="Pin_13_13" pintype="passive"/>
+      <node ref="J1" pin="18" pinfunction="Pin_18_18" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="J1" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
+      <node ref="J2" pin="13" pinfunction="Pin_13_13" pintype="passive"/>
+      <node ref="J2" pin="18" pinfunction="Pin_18_18" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="J2" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW9" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+    </net>
+    <net code="30" name="unconnected-(J1-Pin_1-Pad1)" class="Default">
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(J1-Pin_2-Pad2)" class="Default">
+      <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(J1-Pin_16-Pad16)" class="Default">
+      <node ref="J1" pin="16" pinfunction="Pin_16_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(J2-Pin_1-Pad1)" class="Default">
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(J2-Pin_2-Pad2)" class="Default">
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(J2-Pin_7-Pad7)" class="Default">
+      <node ref="J2" pin="7" pinfunction="Pin_7_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(J2-Pin_9-Pad9)" class="Default">
+      <node ref="J2" pin="9" pinfunction="Pin_9_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(J2-Pin_10-Pad10)" class="Default">
+      <node ref="J2" pin="10" pinfunction="Pin_10_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(J2-Pin_11-Pad11)" class="Default">
+      <node ref="J2" pin="11" pinfunction="Pin_11_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(J2-Pin_12-Pad12)" class="Default">
+      <node ref="J2" pin="12" pinfunction="Pin_12_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(J2-Pin_14-Pad14)" class="Default">
+      <node ref="J2" pin="14" pinfunction="Pin_14_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(J2-Pin_15-Pad15)" class="Default">
+      <node ref="J2" pin="15" pinfunction="Pin_15_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(J2-Pin_19-Pad19)" class="Default">
+      <node ref="J2" pin="19" pinfunction="Pin_19_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(J2-Pin_20-Pad20)" class="Default">
+      <node ref="J2" pin="20" pinfunction="Pin_20_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(J3-Pin_9-Pad9)" class="Default">
+      <node ref="J3" pin="9" pinfunction="Pin_9_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(J3-Pin_13-Pad13)" class="Default">
+      <node ref="J3" pin="13" pinfunction="Pin_13_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(J3-Pin_14-Pad14)" class="Default">
+      <node ref="J3" pin="14" pinfunction="Pin_14_14" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

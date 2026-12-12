@@ -1,0 +1,17 @@
+{
+  "pistas": 1520,
+  "vias": 82,
+  "longitud_mm": 3514.980106150696,
+  "anillo_THT_min_mm": 0.4,
+  "anillos_THT_insuficientes": [],
+  "anchos_3V3_mm": [
+    0.5
+  ],
+  "ancho_min_mm": 0.2,
+  "via_diametros_mm": [
+    0.6
+  ],
+  "via_taladros_mm": [
+    0.3
+  ]
+}

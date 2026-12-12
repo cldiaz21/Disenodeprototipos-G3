@@ -1,0 +1,49 @@
+{
+  "elegida": {
+    "orden": 3,
+    "pendientes": [],
+    "longitud_mm": 3508.7859936009913,
+    "vias": 70,
+    "cota_euclidea_mm": 1624.2861821406848,
+    "expansiones": 4478153
+  },
+  "comparacion": [
+    {
+      "orden": 2,
+      "pendientes": [
+        "/LCD_DC",
+        "/LCD_RESET"
+      ],
+      "longitud_mm": 2961.7572495909067,
+      "vias": 61,
+      "cota_euclidea_mm": 1624.2861821406848,
+      "expansiones": 5057120
+    },
+    {
+      "orden": 3,
+      "pendientes": [],
+      "longitud_mm": 3508.7859936009913,
+      "vias": 70,
+      "cota_euclidea_mm": 1624.2861821406848,
+      "expansiones": 4478153
+    }
+  ],
+  "finalizado": {
+    "pistas": 1520,
+    "vias": 82,
+    "longitud_mm": 3514.980106150696,
+    "anillo_THT_min_mm": 0.4,
+    "anillos_THT_insuficientes": [],
+    "anchos_3V3_mm": [
+      0.5
+    ],
+    "ancho_min_mm": 0.2,
+    "via_diametros_mm": [
+      0.6
+    ],
+    "via_taladros_mm": [
+      0.3
+    ]
+  },
+  "nota_finalizacion": "Las cifras elegida/comparacion corresponden al router antes de completar vías de extremos virtuales y conexión local GND. finalizado contiene el PCB entregado."
+}

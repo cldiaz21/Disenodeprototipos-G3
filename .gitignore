@@ -1,0 +1,13 @@
+build/
+.arduino-data/
+__pycache__/
+*.pyc
+*.sav
+*.gba
+*.zip
+*.rar
+.env
+.env.*
+.DS_Store
+Thumbs.db
+!hardware/originales/STEVE_ACTUAL.zip
