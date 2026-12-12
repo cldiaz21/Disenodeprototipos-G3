@@ -12,7 +12,7 @@ comprobaciones de paquete o compilación no sustituyen una prueba física.
 | Audio | Diagnóstico I2S disponible; audio de juegos pendiente |
 | GBA | No implementado |
 | Batería | No usada; alimentación USB |
-| Carcasa horizontal | Propuesta; no se adjunta CAD ni se inventan medidas |
+| Carcasa horizontal | F3D y 14 STL adjuntos en hardware/carcasa; encaje y agarre sin validación nueva |
 | Usuarios | Sin pruebas externas registradas |
 
 Antes de presentar: ensayar tres arranques, navegación y regreso; jugar varios

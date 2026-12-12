@@ -44,7 +44,7 @@ pulgares; el alcance, lectura y agarre aún requieren validación con personas.
 | Alimentación | USB, sin batería en esta versión |
 | Audio | MAX98357A conectado; audio de juegos pendiente, sin sonido físico validado |
 | GBA | Fuera del alcance implementado |
-| Carcasa | Propuesta horizontal de bandeja y tapa; no se adjunta CAD confirmado |
+| Carcasa | Diseño Fusion 360 y 14 STL adjuntos; encaje y agarre por validar |
 | Usuarios | No hay pruebas externas registradas |
 
 Los filtros y remapeos son mitigaciones: no reparan un puente o fallo de hardware.
@@ -163,7 +163,7 @@ La exposición utiliza el producto en vivo. La pauta de referencia contempla die
 minutos de presentación/demo, tres de preguntas y dos de retroalimentación.
 El [guion y protocolo de demo](docs/PRESENTACION.md) separa lo implementado de lo
 propuesto. Se mantienen como pendientes las mediciones físicas y pruebas reales;
-no se inventan resultados, CAD ni fabricación de carcasa.
+se adjuntan los modelos de carcasa; sus resultados de impresión y encaje requieren prueba física.
 
 Antes de presentar: repetir arranque y navegación tres veces, jugar varios minutos,
 comprobar 20 acciones con X y 60 segundos en reposo sin entradas falsas. Probar
@@ -173,10 +173,19 @@ registrar tiempo, errores, ayuda y cambios aplicados. Ver [VALIDACION](docs/VALI
 - [Presentación en Canva](https://www.canva.com/design/DAHdXP7P9TQ/n6_6XzXS6MQMKGhg9t0tkA/edit)
 - [Pauta IND474](https://pitch.com/v/xnwghp)
 
+### Modelos de carcasa
+
+- [Diseño editable Fusion 360](hardware/carcasa/proyecto-carcasa.f3d)
+- [Paquete original de 14 STL](hardware/carcasa/modelos_stl.zip)
+- [Piezas STL y guía de revisión](hardware/carcasa/README.md)
+
+Los archivos están incorporados sin cambios; no se afirma una validación nueva
+de ajuste, impresión o agarre.
+
 ## 10. Organización y autoría
 
 ```text
-hardware/                          ZIP original, KiCad, BOM y Gerbers recibidos
+hardware/                          KiCad, Gerbers, F3D, STL y archivos originales
 firmware/ConsolaColorExperimental/   Código completo y núcleo de emulación
 firmware/bin/                      UF2 del desarrollo
 sd/roms/gbc/                       Demo original PruebaColor
@@ -191,7 +200,8 @@ toolchain completo. El archivo aportado `STEVE_ACTUAL.zip` se conserva íntegro 
 [`hardware/originales/`](hardware/originales/STEVE_ACTUAL.zip). Se extraen para consulta
 KiCad, BOM, decisiones, reportes y Gerbers en [`hardware/`](hardware/README.md).
 Los documentos contienen estados históricos contradictorios: no se afirma una
-validación nueva ni equivalencia con el montaje ajustado. No contiene CAD de carcasa.
+validación nueva ni equivalencia con el montaje ajustado. Ese ZIP no contiene CAD de carcasa; el equipo lo aportó por separado y está en
+[`hardware/carcasa/`](hardware/carcasa/README.md), con el F3D y el ZIP original de 14 STL.
 Las ilustraciones de la presentación no sustituyen archivos de fabricación.
 
 El núcleo mantiene su MIT y créditos originales. El equipo no se atribuye su

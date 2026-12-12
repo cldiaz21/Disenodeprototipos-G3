@@ -1,0 +1,79 @@
+{
+  "original_files": {
+    "proyecto-carcasa.f3d": "614e174b515a51eb5675077c9668cdbd10021f14ac21843f6d1ecaa34995bda3",
+    "modelos_stl.zip": "c257851d40cfddd8acb02363e364afa1cb95a55ba29408b7eb517a0e0f0d6820"
+  },
+  "stl_count": 14,
+  "stl": [
+    {
+      "file": "modelos_stl/base.stl",
+      "triangles": 4900,
+      "sha256": "8622bb045846633a9cecbb7d21b2458c3c71c7698d78b0deea0a31087922904d"
+    },
+    {
+      "file": "modelos_stl/boton +.stl",
+      "triangles": 936,
+      "sha256": "43a130e3310a82a3bc80975cd270018d169c000a1d8aa62a6917f613073d795c"
+    },
+    {
+      "file": "modelos_stl/boton -.stl",
+      "triangles": 904,
+      "sha256": "3374e81ed0f44942da28c2482bc5702ee7fafd7971c3aa3d39c5182dd1cbff2c"
+    },
+    {
+      "file": "modelos_stl/Boton B.stl",
+      "triangles": 3884,
+      "sha256": "e868a78cdce74801eef671c64a260cbf5d1827105f1d845118d875b64ba9e3a7"
+    },
+    {
+      "file": "modelos_stl/boton l.stl",
+      "triangles": 960,
+      "sha256": "ce0861f6264908bfc00f8e6c4a469d73252915d7e2b3c02543cf4103223889c6"
+    },
+    {
+      "file": "modelos_stl/boton R.stl",
+      "triangles": 1256,
+      "sha256": "4c2ecc738e909c05e5e135ba19605226f049bcb50ec1658cc607ee8edf646e2b"
+    },
+    {
+      "file": "modelos_stl/boton x.stl",
+      "triangles": 3460,
+      "sha256": "4d60471bea12c8738b9112634e9670fe527cf6e314189e7bb39ec7ff0615a1fa"
+    },
+    {
+      "file": "modelos_stl/boton Y.stl",
+      "triangles": 3448,
+      "sha256": "f4c2743f9d1297006234577ef9d1edd042a5e637d71b30790df86758b87249b4"
+    },
+    {
+      "file": "modelos_stl/botón a.stl",
+      "triangles": 3136,
+      "sha256": "6f4bc4f12f18a956c1a3cd76282ef590f5cf58b6d24f580e7718929371354cd5"
+    },
+    {
+      "file": "modelos_stl/botón cruz.stl",
+      "triangles": 3424,
+      "sha256": "c3827c95cc3430a45e5405aaca514bd5ce9620785c3e587d5f6bf130b539b18d"
+    },
+    {
+      "file": "modelos_stl/select.stl",
+      "triangles": 1704,
+      "sha256": "09a72ac67e500ae13ec768c655e517d00819482700646ab98115b0ac2bd27ccc"
+    },
+    {
+      "file": "modelos_stl/start.stl",
+      "triangles": 1580,
+      "sha256": "53107fa1970638289784d8ad15614a9fb50f31ca1d6c9dac51ecd23641c88699"
+    },
+    {
+      "file": "modelos_stl/tapa.stl",
+      "triangles": 22358,
+      "sha256": "35861668e099e003891ce46b91cf49cf31dcfc295b2c57f5787861801a6620d1"
+    },
+    {
+      "file": "modelos_stl/vastagochico.stl",
+      "triangles": 660,
+      "sha256": "2fa3ca72f896b3cbfa8a22bd0b00dcf2139368f59e5220ed15b2c85cae2a2df6"
+    }
+  ]
+}

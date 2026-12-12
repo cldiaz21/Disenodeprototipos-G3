@@ -38,5 +38,8 @@ ni que el diseño esté validado para una nueva fabricación. Contrastar revisi�
 netlist, montaje y pinout antes de reutilizarlo. El manifiesto informa coincidencia
 de hashes de los reportes y cualquier referencia a hoja ausente.
 
-No se encontró CAD de carcasa (STEP/STL) en el archivo recibido. La carcasa sigue
-documentada como propuesta horizontal, separada del diseño de PCB.
+El ZIP STEVE_ACTUAL no contiene CAD de carcasa. Posteriormente el equipo aportó
+[`carcasa/proyecto-carcasa.f3d`](carcasa/proyecto-carcasa.f3d) y
+[`carcasa/modelos_stl.zip`](carcasa/modelos_stl.zip), disponibles también como
+14 STL extraídos. Ver [carcasa/README.md](carcasa/README.md). No se ha realizado
+una validación nueva de encaje o impresión como parte de la publicación.

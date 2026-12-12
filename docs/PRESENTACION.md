@@ -16,7 +16,7 @@ para este recorrido. No prometer funciones que no se pueden demostrar.
 | 9 Arquitectura | 2:55–3:20 | GPIO, SPI compartido con CS, I2S conectado pero audio pendiente. |
 | 10 Costos | 3:20–3:45 | $52.000 estimados del equipo, aporte UAI; $63.000 con reserva. |
 | 11 PCB | 3:45–4:30 | Mostrar la placa en vivo; orientación en espejo y remapeo; límites eléctricos. |
-| 12 Carcasa | 4:30–5:15 | Propuesta horizontal, acceso USB/SD y mantenimiento; no inventar medidas ni CAD. |
+| 12 Carcasa | 4:30–5:15 | Formato horizontal, CAD Fusion 360 y 14 STL adjuntos; explicar acceso USB/SD y mantenimiento, sin inventar pruebas de encaje. |
 | 13 Firmware | 5:15–5:45 | Menú, microSD, caché compartida, X→A, A/Y desactivados, UP/RIGHT excluyentes. |
 | 14 Código | 5:45–6:10 | Leer/filtrar, emular, publicar cuadro, transferir regiones y guardar RAM. |
 | 15 Funcionalidad | 6:10–6:40 | Resultados históricos frente a pruebas pendientes; no confundir FPS con fluidez validada. |

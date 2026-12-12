@@ -11,3 +11,4 @@ __pycache__/
 .DS_Store
 Thumbs.db
 !hardware/originales/STEVE_ACTUAL.zip
+!hardware/carcasa/modelos_stl.zip
